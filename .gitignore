@@ -1,0 +1,30 @@
+
+# Dataset - do not upload
+bottle/
+cable/
+capsule/
+carpet/
+grid/
+hazelnut/
+leather/
+metal_nut/
+pill/
+screw/
+tile/
+toothbrush/
+transistor/
+wood/
+zipper/
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# System files
+.DS_Store
+Thumbs.db
+
+
+

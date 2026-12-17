@@ -1,0 +1,45 @@
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:128:Image AUROC: 0.9937
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:129:Pixel AUROC (sampled): 0.9821
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:131:Evaluation completed: bottle
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:313:Image AUROC: 0.7268
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:314:Pixel AUROC (sampled): 0.9349
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:316:Evaluation completed: cable
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:471:Image AUROC: 0.7459
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:472:Pixel AUROC (sampled): 0.9790
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:474:Evaluation completed: capsule
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:614:Image AUROC: 0.8459
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:615:Pixel AUROC (sampled): 0.9704
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:617:Evaluation completed: carpet
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:718:Image AUROC: 0.7009
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:719:Pixel AUROC (sampled): 0.8723
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:721:Evaluation completed: grid
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:851:Image AUROC: 0.9693
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:852:Pixel AUROC (sampled): 0.9877
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:854:Evaluation completed: hazelnut
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1001:Image AUROC: 0.9800
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1002:Pixel AUROC (sampled): 0.9913
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1004:Evaluation completed: leather
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1139:Image AUROC: 0.9150
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1140:Pixel AUROC (sampled): 0.9574
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1142:Evaluation completed: metal_nut
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1338:Image AUROC: 0.7130
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1339:Pixel AUROC (sampled): 0.9353
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1341:Evaluation completed: pill
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1524:Image AUROC: 0.6639
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1525:Pixel AUROC (sampled): 0.9756
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1527:Evaluation completed: screw
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1667:Image AUROC: 0.7890
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1668:Pixel AUROC (sampled): 0.8454
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1670:Evaluation completed: tile
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1724:Image AUROC: 0.8750
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1725:Pixel AUROC (sampled): 0.9890
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1727:Evaluation completed: toothbrush
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1847:Image AUROC: 0.6812
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1848:Pixel AUROC (sampled): 0.8524
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1850:Evaluation completed: transistor
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1951:Image AUROC: 0.9746
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1952:Pixel AUROC (sampled): 0.9300
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:1954:Evaluation completed: wood
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:2134:Image AUROC: 0.7298
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:2135:Pixel AUROC (sampled): 0.9769
+C:\Users\ANUSHKA\Downloads\mvtec_anomaly_detection.tar(1)\mvtec_anomaly_detection\patchcore_evaluation_results.txt:2137:Evaluation completed: zipper
